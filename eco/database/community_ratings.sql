@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS community_ratings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    rating TINYINT UNSIGNED NOT NULL,
+    reviewer_name VARCHAR(100) DEFAULT '',
+    comment VARCHAR(500) DEFAULT '',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

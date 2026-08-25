@@ -1,0 +1,9 @@
+MAIL_ENABLED=true
+MAIL_HOST=smtp.gmail.com
+MAIL_USERNAME=heljieherana819@gmail.com
+MAIL_PASSWORD=PASTE_YOUR_16_CHAR_APP_PASSWORD_HERE
+MAIL_PORT=587
+MAIL_ENCRYPTION=tls
+MAIL_FROM_EMAIL=heljieherana819@gmail.com
+MAIL_FROM_NAME=EcoTrade
+APP_URL=http://localhost/eco
